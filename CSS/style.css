@@ -1,0 +1,21 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+#ludris{
+    width: 500px;
+    height: 500px;
+    background-color: lightskyblue;
+    margin: 100px 500px 100px 100px;
+    padding: 50px 50px 50px 50px;
+    font-family: "Honk";
+}
+#raichu{
+    width: 500px;
+    height: 500px;
+    background-color: coral;
+    margin: 0px 100px 100px 500px;
+    padding: 50px 50px 50px 50px;
+    font-family: "Honk";
+}
